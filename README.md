@@ -1,22 +1,22 @@
 <div align="center">
 
-  <h1>🔮 Vengeance Utilities • Spatial HUD & Dev Hub</h1>
-  <p><strong>Interactive 3D glassmorphism music HUD, synced lyrics engine, live telemetry & developer portfolio.</strong></p>
+  <h1>⚡ Vengeance Utilities • Apps &amp; Website</h1>
+  <p><strong>The landing page for Vengeance Desktop and Vengeance Player — quiet white, oversized type, smooth motion.</strong></p>
 
   <p>
     <a href="https://vengeanceutilities.de">
-      <img src="https://img.shields.io/badge/Live_Site-vengeanceutilities.de-a855f7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Site">
+      <img src="https://img.shields.io/badge/Live_Site-vengeanceutilities.de-7b5cff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Site">
     </a>
-    <img src="https://img.shields.io/badge/UI-3D_Spatial_Glass-ec4899?style=for-the-badge" alt="3D Spatial Glass">
-    <img src="https://img.shields.io/badge/Stack-HTML5%20%7C%20CSS3%20%7C%20ES6+-3b82f6?style=for-the-badge" alt="Tech Stack">
-    <img src="https://img.shields.io/badge/Database-Supabase_REST-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+    <img src="https://img.shields.io/badge/Vengeance_Desktop-1.0.5-101014?style=for-the-badge&logo=windows&logoColor=white" alt="Vengeance Desktop 1.0.5">
+    <img src="https://img.shields.io/badge/Vengeance_Player-5.3-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Vengeance Player 5.3">
+    <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge" alt="License">
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Lyrics-LRCLIB_Synced-22c55e?style=flat-square" alt="LRCLIB">
-    <img src="https://img.shields.io/badge/Presence-Lanyard_API-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord Presence">
-    <img src="https://img.shields.io/badge/Server-Fabric_Modded-f59e0b?style=flat-square" alt="Minecraft Fabric">
-    <img src="https://img.shields.io/badge/App-Vengeance_Player_5.1-a855f7?style=flat-square&logo=android&logoColor=white" alt="Vengeance Player">
+    <img src="https://img.shields.io/badge/Stack-HTML5_%7C_CSS3_%7C_JS-f59e0b?style=flat-square" alt="Stack">
+    <img src="https://img.shields.io/badge/Build-none-22c55e?style=flat-square" alt="No build step">
+    <img src="https://img.shields.io/badge/Dependencies-0-6d6d77?style=flat-square" alt="Zero dependencies">
+    <img src="https://img.shields.io/badge/Hosted_on-GitHub_Pages-181717?style=flat-square&logo=github" alt="GitHub Pages">
   </p>
 
 </div>
@@ -25,65 +25,106 @@
 
 ### ✨ Overview
 
-**Vengeance Utilities** kombiniert ein schwebendes 3D-Glassmorphism-Musik-HUD mit Live-System-Telemetrie, App-Releases und einem direkt gekoppelten Supabase-Control-Center — inspiriert von modernen Spatial-Desktop-Skins.
+This site is one static page: no framework, no build step, no database. Everything lives in `index.html` — markup, CSS and JavaScript. It brings both apps together and sends visitors straight to the matching GitHub release.
 
-- **🧊 Spatial 3D Floating HUD:** Schwerelos schwebende Glass-Panels (`Continue Playing`, `Album Card`, `Control Dock`) mit interaktivem Maus-Tilt, iOS-Lockscreen-Uhr und dynamischem **Screen-Edge Ambient Glow** passend zur Song-Palette.
-- **🔍 7-Platform Universal Search:** Direkte Live-Suche über *YouTube Music, Spotify, Spotify Web Player, Apple Music, SoundCloud, Amazon Music* und *Automatic* — inklusive Support für unveröffentlichte Tracks & Leaks.
-- **🎤 Kinetic Synced Lyrics (LRCLIB):** Echtzeit-synchronisierte Lyrics mit Glow-Fokus, Click-to-Seek, verschiedenen Layout-Modi (*Left Flow*, *Centered Glow*, *Focus Line*) und **Other Lyrics**-Versionsauswahl.
-- **🎬 Smart Video / Cover Backdrop:** Vollbild-Musikvideo im Hintergrund mit automatischer Erkennung gesperrter Embeds — wechselt bei Bedarf nahtlos in den geblurrten **Cover Mode**.
-- **📡 Live Ecosystem Telemetry:**
-  - **Discord Presence:** Echtzeit-Status & Spotify-Activity über die Lanyard REST API.
-  - **Minecraft Fabric Server:** Live-Ping, Spieleranzahl und One-Click-IP-Copy (`vengeanceutilities.de`).
-  - **Vengeance Apps Hub:** Direkte GitHub-Release-Anbindung inkl. Download-Counter für die **Vengeance Player 5.1 APK**.
-- **🎛️ Vengeance OS Control Center (`dashboard.html`):** Echtzeit-Verwaltung für Profil, Akzentfarben, Fonts, CRT-Scanlines, Drag-&-Drop-Playlist-Sortierung, YouTube-Auto-Fill und JSON-Backups.
+- **🎧 Two apps, one story:** Vengeance Desktop (Windows x64) and Vengeance Player (Android) side by side, with feature lists and direct download buttons.
+- **🌊 Motion that feels smooth:** headlines slide out of a mask, cards fade in with a stagger while scrolling, a feature marquee runs endlessly, the nav shrinks with a scroll progress bar, the app mock tilts with the pointer and drifts slightly on scroll.
+- **📱 Fully responsive:** desktop split hero, a stacked tablet layout, and a mobile view where buttons wrap instead of squeezing.
+- **🖼️ Real screenshots:** the player in the library and in fullscreen video mode with synced lyrics — compressed JPEGs so the page stays fast.
+- **❓ Honest answers:** an FAQ about price, accounts, music sources, the SmartScreen warning and system requirements.
+- **⭐ No fake numbers:** the star button in the nav loads the real GitHub star count and only shows the number from 10 stars up — below that it just says "Star".
 
 ---
 
-### 🛠️ Tech Stack & APIs
+### 🗂️ Page Sections
 
-| Bereich | Technologien & Schnittstellen |
+| Section | Anchor | Content |
+| :--- | :--- | :--- |
+| Hero | `#top` | oversized title, short pitch, download buttons, live desktop screenshot |
+| Marquee | — | endless band of the core features |
+| Apps | `#apps` | Vengeance Desktop 1.0.5 and Vengeance Player 5.3 as large cards |
+| Features | `#features` | six cards: streaming without ads, DSP, gaming HUD, lyrics & video, Discord RPC, your own files |
+| Screens | `#shots` | library view and fullscreen video mode |
+| More | `#more` | Bluetooth Bridge, this website, GitHub profile |
+| Download | `#download` | release card (free, open source, no account) and the "Latest Builds" list |
+| FAQ | `#faq` | five expandable questions |
+| Closing | — | "Press play.", buttons and social links |
+
+---
+
+### 🎨 Design System
+
+Everything is driven by CSS variables in `:root` — change one value and the whole page follows:
+
+| Variable | Value | Meaning |
+| :--- | :--- | :--- |
+| `--paper` | `#ffffff` | page background |
+| `--ink` | `#101014` | text and dark surfaces |
+| `--muted` | `#6d6d77` | secondary text |
+| `--panel` | `#f4f4f6` | alternating section background |
+| `--line` | `#e8e8ec` | borders and dividers |
+| `--accent` | `#7b5cff` | violet accents (e.g. the dot in the title) |
+| `--radius` | `28px` | card corner radius |
+| `--ease` | `cubic-bezier(.16,1,.3,1)` | default easing for every movement |
+
+**Type:** [Outfit](https://fonts.google.com/specimen/Outfit) for headings, [Inter](https://fonts.google.com/specimen/Inter) for body copy (both via Google Fonts).
+
+---
+
+### 🛠️ Tech Stack
+
+| Area | Technology |
 | :--- | :--- |
-| **Frontend** | Vanilla HTML5, Modern CSS3 (`backdrop-filter`, 3D CSS Transforms, Keyframe Floating), ES6+ JavaScript |
-| **Backend & BaaS** | [Supabase](https://supabase.com/) (PostgreSQL & Direct REST API) |
-| **Audio & Video** | Hybrid YouTube Embed + `postMessage` Engine mit Browser-resilienter Hybrid-Timeline |
-| **Search & Lyrics** | [LRCLIB API](https://lrclib.net/) (Synced & Plain LRC) & iTunes JSONP Search API |
-| **Live Telemetry** | [Lanyard API](https://github.com/Phineas/lanyard) (Discord), [McStatus.io v2](https://mcstatus.io/) (Minecraft), GitHub Releases API |
-| **Icons & Fonts** | FontAwesome 6.5, Google Fonts (`Outfit`, `Inter`, `Fira Code`, `Roboto Mono`) |
+| Markup | HTML5, semantic sections, ARIA on the accordion and navigation |
+| Styling | Modern CSS3: grid, flexbox, `clamp()`, custom properties, `backdrop-filter` |
+| Motion | IntersectionObserver for scroll reveals, `requestAnimationFrame` for tilt and parallax, plain CSS transitions |
+| JavaScript | Vanilla ES6+, no libraries |
+| Assets | JPEG screenshots + PNG logo (about 400 KB total) |
+| Icons | inline SVG, no icon font |
+| Hosting | GitHub Pages with a `CNAME` for vengeanceutilities.de |
 
 ---
 
 ### 📂 Repository Structure
 
 ```text
-├── index.html          # Öffentliches Spatial 3D Music HUD & Developer Showcase
-├── dashboard.html      # Vengeance OS Control Center (Supabase Live-Editor & Backup)
-├── schema.sql          # Supabase Tabellenstruktur & Open-Access Policies
-└── README.md           # Projektdokumentation
+├── index.html          # The whole landing page (markup, CSS and JS in one file)
+├── assets/
+│   ├── desktop.jpg     # Screenshot: library, right panel and player bar
+│   ├── tv.jpg          # Screenshot: fullscreen video mode with lyrics
+│   └── logo.png        # Logo and favicon
+├── player.html         # Legacy page — kept around, linked from nowhere
+├── CNAME               # vengeanceutilities.de
+└── README.md           # This file
 ```
 
----
+> `player.html` is the old site (the browser player). It is intentionally **not** linked and has no effect on the website — it just sits in the repo.
 
-### ⌨️ Hotkeys & Shortcuts
-
-| Taste / Shortcut | Kontext | Aktion |
-| :--- | :--- | :--- |
-| `Space` | HUD (`index.html`) | Play / Pause |
-| `→` / `←` | HUD (`index.html`) | Nächster / Vorheriger Track |
-| `H` | HUD (`index.html`) | **Zen Mode** umschalten (UI aus-/einblenden) |
-| `Esc` | HUD (`index.html`) | Aktive Modals, Such-Overlay & Popover schließen |
-| `Strg + S` | Dashboard (`dashboard.html`) | Aktiven Einstellungs-Tab sofort in Supabase speichern |
 
 ---
 
-### 💻 Developer Rig Specs
+### ✏️ Customizing
 
-| Komponente | Spezifikation |
+| What | Where |
 | :--- | :--- |
-| **OS** | Windows 11 Pro (AtlasOS) |
-| **CPU** | AMD Ryzen 7 5800X |
-| **GPU** | AMD Radeon RX 6750 XT |
-| **RAM** | 32 GB DDR4 @ 3600 MHz |
-| **Mainboard** | ASUS ROG Strix B550-A Gaming |
+| Colors, radius, easing | `:root` at the top of the `<style>` block |
+| Copy and headlines | directly inside the matching `<section>` |
+| Download links | buttons use `releases/latest` — they always point at the newest build |
+| FAQ | the `.q` list in `#faq` (add another `<div class="q">` for a new entry) |
+| Screenshots | replace `assets/desktop.jpg` and `assets/tv.jpg`, keep the file names |
+| Social links | the `.socials` block in the closing section |
+| Version line in the hero | the `.meta` line ("Desktop 1.0.5 · Android 5.3 …") |
+
+---
+
+### 🔗 Links
+
+- **Website:** [vengeanceutilities.de](https://vengeanceutilities.de)
+- **Vengeance Desktop:** [repository](https://github.com/VengeanceUtilities/VengeanceDesktop) · [latest release](https://github.com/VengeanceUtilities/VengeanceDesktop/releases/latest)
+- **Vengeance Player:** [repository](https://github.com/VengeanceUtilities/VengeancePlayer) · [latest release](https://github.com/VengeanceUtilities/VengeancePlayer/releases/latest)
+- **Discord:** [discord.gg/GCU3SU5fKH](https://discord.gg/GCU3SU5fKH)
+- **Instagram:** [@UpperEchelon.dev](https://www.instagram.com/UpperEchelon.dev)
+- **YouTube:** [@UpperEcheloniVrx](https://www.youtube.com/@UpperEcheloniVrx)
 
 ---
 
