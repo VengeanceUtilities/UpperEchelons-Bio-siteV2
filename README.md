@@ -7,7 +7,7 @@
     <a href="https://vengeanceutilities.de">
       <img src="https://img.shields.io/badge/Live_Site-vengeanceutilities.de-7b5cff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Site">
     </a>
-    <img src="https://img.shields.io/badge/Vengeance_Desktop-1.0.5-101014?style=for-the-badge&logo=windows&logoColor=white" alt="Vengeance Desktop 1.0.5">
+    <img src="https://img.shields.io/badge/Vengeance_Desktop-1.1.5-101014?style=for-the-badge&logo=windows&logoColor=white" alt="Vengeance Desktop 1.1.5">
     <img src="https://img.shields.io/badge/Vengeance_Player-5.3-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Vengeance Player 5.3">
     <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge" alt="License">
   </p>
@@ -42,7 +42,7 @@ This site is one static page: no framework, no build step, no database. Everythi
 | :--- | :--- | :--- |
 | Hero | `#top` | oversized title, short pitch, download buttons, live desktop screenshot |
 | Marquee | — | endless band of the core features |
-| Apps | `#apps` | Vengeance Desktop 1.0.5 and Vengeance Player 5.3 as large cards |
+| Apps | `#apps` | Vengeance Desktop 1.1.5 and Vengeance Player 5.3 as large cards |
 | Features | `#features` | six cards: streaming without ads, DSP, gaming HUD, lyrics & video, Discord RPC, your own files |
 | Screens | `#shots` | library view and fullscreen video mode |
 | More | `#more` | Bluetooth Bridge, this website, GitHub profile |
@@ -113,7 +113,7 @@ Everything is driven by CSS variables in `:root` — change one value and the wh
 | FAQ | the `.q` list in `#faq` (add another `<div class="q">` for a new entry) |
 | Screenshots | replace `assets/desktop.jpg` and `assets/tv.jpg`, keep the file names |
 | Social links | the `.socials` block in the closing section |
-| Version line in the hero | the `.meta` line ("Desktop 1.0.5 · Android 5.3 …") |
+| Version line in the hero | the `.meta` line ("Desktop 1.1.5 · Android 5.3 …") |
 
 ---
 
