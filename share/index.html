@@ -180,15 +180,53 @@
     if (btn) btn.remove();
   };
 
-  if ((isYtId || otherUrl.indexOf("soundcloud.com") !== -1)) {
-    var play = document.createElement("button");
-    play.className = "play";
-    play.type = "button";
-    play.setAttribute("aria-label", "Play");
-    play.innerHTML = '<span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>';
-    play.addEventListener("click", startPlayback);
-    stage.appendChild(play);
-  }
+  // Vengeance Player register its own deep links; this forwards a shared song straight into the app.
+  var androidStore = "https://play.google.com/store/apps/details?id=de.vengeanceutilities.vengeanceplayer";
+  var androidIntent = function () {
+    var path = yt ? "track?y=" + yt : "track?u=" + encodeURIComponent(otherUrl || "");
+    if (title) path += "&n=" + encodeURIComponent(title);
+    if (artist) path += "&a=" + encodeURIComponent(artist);
+    return "intent://vengeance/" + path + "#Intent;scheme=vengeance;package=de.vengeanceutilities.vengeanceplayer;S.browser_fallback_url=" + encodeURIComponent(androidStore) + ";end";
+  };
+  var isAndroid = /Android/i.test(navigator.userAgent || "");
+
+  var isAndroid = /Android/i.test(navigator.userAgent || "");
+  // Vengeance Player registers its own deep links; this hands a shared song straight to the app.
+  var androidStore = "https://play.google.com/store/apps/details?id=de.vengeanceutilities.vengeanceplayer";
+  var androidIntentUrl = function () {
+    var path = yt ? "track?y=" + yt : "track?u=" + encodeURIComponent(otherUrl || "");
+    if (title) path += "&n=" + encodeURIComponent(title);
+    if (artist) path += "&a=" + encodeURIComponent(artist);
+    return "intent://vengeance/" + path + "#Intent;scheme=vengeance;package=de.vengeanceutilities.vengeanceplayer;S.browser_fallback_url=" + encodeURIComponent(androidStore) + ";end";
+  };
+  var androidCanTakeIt = isAndroid && (isYtId || !!otherUrl);
+  var androidIntentButton = function () {
+    var a = document.createElement("a");
+    a.className = androidCanTakeIt ? "primary" : "";
+    a.textContent = androidCanTakeIt ? "Open in Vengeance Player" : "Get Vengeance Player";
+    if (androidCanTakeIt) {
+      a.href = androidIntentUrl();
+    } else {
+      a.href = androidStore;
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
+    return a;
+  };
+
+  var play = document.createElement("button");
+  play.className = "play";
+  play.type = "button";
+  play.setAttribute("aria-label", androidCanTakeIt ? "Open in Vengeance Player" : "Play");
+  play.innerHTML = '<span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>';
+  play.addEventListener("click", function () {
+    if (androidCanTakeIt) {
+      location.href = androidIntentUrl();
+      return;
+    }
+    startPlayback();
+  });
+  stage.appendChild(play);
   card.appendChild(stage);
 
   var meta = document.createElement("div");
@@ -213,6 +251,10 @@
 
   var actions = document.createElement("div");
   actions.className = "actions";
+  card.appendChild(actions);
+
+  // On Android the share link is the hand-off into Vengeance Player, not a YouTube detour.
+  actions.appendChild(androidIntentButton());
   if (youtubeUrl) {
     var ext = document.createElement("a");
     ext.href = youtubeUrl;
@@ -222,11 +264,12 @@
     actions.appendChild(ext);
   }
   var get = document.createElement("a");
-  get.className = "primary";
-  get.href = "/";
-  get.textContent = "Get Vengeance free";
+  get.className = isAndroid ? "" : "primary";
+  get.href = isAndroid ? androidStore : "/";
+  get.target = isAndroid ? "_blank" : "_self";
+  get.rel = "noopener";
+  get.textContent = isAndroid ? "Get Vengeance Player" : "Get Vengeance free";
   actions.appendChild(get);
-  card.appendChild(actions);
 
   app.appendChild(card);
 })();
