@@ -7,7 +7,7 @@
     <a href="https://vengeanceutilities.de">
       <img src="https://img.shields.io/badge/Live_Site-vengeanceutilities.de-7b5cff?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Live Site">
     </a>
-    <img src="https://img.shields.io/badge/Vengeance_Desktop-1.2.0-101014?style=for-the-badge&logo=windows&logoColor=white" alt="Vengeance Desktop 1.1.6">
+    <img src="https://img.shields.io/badge/Vengeance_Desktop-1.2.0-101014?style=for-the-badge&logo=windows&logoColor=white" alt="Vengeance Desktop 1.2.0">
     <img src="https://img.shields.io/badge/Vengeance_Player-5.3-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Vengeance Player 5.3">
     <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge" alt="License">
   </p>
