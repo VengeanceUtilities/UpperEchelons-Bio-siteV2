@@ -93,13 +93,10 @@ Everything is driven by CSS variables in `:root` — change one value and the wh
 │   ├── desktop.jpg     # Screenshot: library, right panel and player bar
 │   ├── tv.jpg          # Screenshot: fullscreen video mode with lyrics
 │   └── logo.png        # Logo and favicon
-├── player.html         # Legacy page — kept around, linked from nowhere
+├── share/index.html    # Shared-track landing page
 ├── CNAME               # vengeanceutilities.de
 └── README.md           # This file
 ```
-
-> `player.html` is the old site (the browser player). It is intentionally **not** linked and has no effect on the website — it just sits in the repo.
-
 
 ---
 
